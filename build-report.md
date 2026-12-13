@@ -1,11 +1,11 @@
 # Build report
 
-Last run: 2026-12-12 04:03 MST — 60 article(s) in the edition.
+Last run: 2026-12-13 02:06 MST — 50 article(s) in the edition.
 
 | Category | Feed | Status | New articles | Notes |
 |---|---|---|---|---|
-| World News | NYT - World News | OK | 22 | fulltext failed for 'He Helped Topple Maduro. A Giant Oil Deal Was His Reward.': 403 Client Error: Forbidden for url: https://www.nytimes.com/2026/12/11/world/americas/venezuela-ale; fulltext failed for 'Live Updates: Fatal Blasts at Serbian Explosives Plant Injur': 403 Client Error: Forbidden for u |
-| World News | BBC News - World | OK | 18 |  |
+| World News | NYT - World News | OK | 14 | fulltext failed for 'Blasts at Serbian Explosives Factory Kill at Least 11 and In': 403 Client Error: Forbidden for url: https://www.nytimes.com/2026/12/12/world/europe/serbia-explosiv; fulltext failed for 'Canada and India Reach Sweeping Trade Deal': 403 Client Error: Forbidden for url: https://www |
+| World News | BBC News - World | OK | 16 |  |
 | Malaysia News | The Star - Nation | FEED ERROR | 0 | 404 Client Error: Not Found for url: https://www.thestar.com.my/rss/News/Nation |
 | Malaysia News | The Star - News | FEED ERROR | 0 | 404 Client Error: Not Found for url: https://www.thestar.com.my/rss/News |
 | Hollywood & Entertainment | The Hollywood Reporter | OK | 10 |  |

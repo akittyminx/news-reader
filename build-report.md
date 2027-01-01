@@ -1,11 +1,11 @@
 # Build report
 
-Last run: 2026-12-30 18:42 MST — 61 article(s) in the edition.
+Last run: 2026-12-31 18:54 MST — 55 article(s) in the edition.
 
 | Category | Feed | Status | New articles | Notes |
 |---|---|---|---|---|
-| World News | NYT - World News | OK | 16 | fulltext failed for 'Cuba’s Military Suffers From Fuel Shortages and Old Equipmen': 403 Client Error: Forbidden for url: https://www.nytimes.com/2026/12/30/world/americas/cuba-military; fulltext failed for 'His Gamble Helped Beat Back Heroin, but Potent New Drugs Hav': 403 Client Error: Forbidden fo |
-| World News | BBC News - World | OK | 25 |  |
+| World News | NYT - World News | OK | 18 | fulltext failed for 'Inside Ukraine’s Largest Counteroffensive of the Year': 403 Client Error: Forbidden for url: https://www.nytimes.com/2026/12/31/world/europe/ukraine-counter; fulltext failed for 'How Tehran’s Secret Plans, and a Critical Mistake, Reshaped ': 403 Client Error: Forbidden for url:  |
+| World News | BBC News - World | OK | 17 |  |
 | Malaysia News | The Star - Nation | FEED ERROR | 0 | 404 Client Error: Not Found for url: https://www.thestar.com.my/rss/News/Nation |
 | Malaysia News | The Star - News | FEED ERROR | 0 | 404 Client Error: Not Found for url: https://www.thestar.com.my/rss/News |
 | Hollywood & Entertainment | The Hollywood Reporter | OK | 10 |  |
